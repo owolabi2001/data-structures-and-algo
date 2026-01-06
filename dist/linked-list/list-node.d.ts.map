@@ -1,0 +1,1 @@
+{"version":3,"file":"list-node.d.ts","sourceRoot":"","sources":["../../src/linked-list/list-node.ts"],"names":[],"mappings":"AAAA,qBAAa,QAAQ,CAAC,CAAC;IACnB,KAAK,EAAE,CAAC,CAAC;IACT,IAAI,EAAE,QAAQ,CAAC,CAAC,CAAC,GAAG,IAAI,CAAQ;gBAEpB,KAAK,EAAC,CAAC;CAGtB"}

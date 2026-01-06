@@ -1,0 +1,1 @@
+{"version":3,"file":"linked-list.d.ts","sourceRoot":"","sources":["../../src/linked-list/linked-list.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,QAAQ,EAAE,MAAM,gBAAgB,CAAC;AAE1C,qBAAa,UAAU,CAAC,CAAC;IACrB,IAAI,EAAE,QAAQ,CAAC,CAAC,CAAC,GAAG,IAAI,CAAQ;IAChC,MAAM,EAAE,MAAM,CAAI;IAElB,MAAM,CAAC,KAAK,EAAC,CAAC;IAed,OAAO,CAAC,KAAK,EAAC,CAAC;CAYlB"}

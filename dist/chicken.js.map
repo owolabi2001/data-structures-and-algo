@@ -1,0 +1,1 @@
+{"version":3,"file":"chicken.js","sourceRoot":"","sources":["../src/chicken.ts"],"names":[],"mappings":"AAAA,MAAM,OAAO,OAAO;IACR,IAAI,CAAS;IACrB,YAAY,IAAY;QACpB,IAAI,CAAC,IAAI,GAAG,IAAI,CAAC;IACrB,CAAC;IACM,MAAM;QACT,OAAO,CAAC,GAAG,CAAC,GAAG,IAAI,CAAC,IAAI,mBAAmB,CAAC,CAAC;IACjD,CAAC;CACJ"}
