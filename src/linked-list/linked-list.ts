@@ -46,6 +46,36 @@ export class LinkedList<T> {
     }
 
     remove(value:T) {
+        if (!this.head) return false;
+
+        let current = this.head;
+        let previous: ListNode<T> | null = null;
+
+        while(current){
+            if(current.value === value){
+                if(previous){
+                    previous.next = current.next;
+                }else{
+                    this.head = current.next;
+                }
+
+                this.length--;
+                return;
+            }
+            previous = current;
+        }
+    }
+
+    toArray(): T [ ]{
+        const elements: T[] = [];
+        let current = this.head;
+
+        while(current){
+            elements.push(current.value);
+            current = current.next;
+        }
+
+        return elements;
     }
 
 }
