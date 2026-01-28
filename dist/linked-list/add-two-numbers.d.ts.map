@@ -1,0 +1,1 @@
+{"version":3,"file":"add-two-numbers.d.ts","sourceRoot":"","sources":["../../src/linked-list/add-two-numbers.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,QAAQ,EAAE,MAAM,gBAAgB,CAAC;AAE/C,eAAO,MAAM,aAAa,GAAI,IAAI,QAAQ,CAAC,MAAM,CAAC,GAAG,IAAI,EAAE,IAAI,QAAQ,CAAC,MAAM,CAAC,GAAG,IAAI,SAmBrF,CAAA;AAED,eAAO,MAAM,wBAAwB,GAAI,MAAM,QAAQ,CAAC,MAAM,CAAC,GAAG,IAAI,aAarE,CAAA"}

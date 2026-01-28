@@ -4,5 +4,8 @@ export declare class LinkedList<T> {
     length: number;
     append(value: T): void;
     prepend(value: T): void;
+    find(value: T): ListNode<T> | null;
+    remove(value: T): false | undefined;
+    toArray(): T[];
 }
 //# sourceMappingURL=linked-list.d.ts.map

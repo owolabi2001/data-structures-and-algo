@@ -27,5 +27,43 @@ export class LinkedList {
         }
         this.length++;
     }
+    find(value) {
+        let current = this.head;
+        while (current) {
+            if (current.value === value) {
+                return current;
+            }
+            current = current.next;
+        }
+        return null;
+    }
+    remove(value) {
+        if (!this.head)
+            return false;
+        let current = this.head;
+        let previous = null;
+        while (current) {
+            if (current.value === value) {
+                if (previous) {
+                    previous.next = current.next;
+                }
+                else {
+                    this.head = current.next;
+                }
+                this.length--;
+                return;
+            }
+            previous = current;
+        }
+    }
+    toArray() {
+        const elements = [];
+        let current = this.head;
+        while (current) {
+            elements.push(current.value);
+            current = current.next;
+        }
+        return elements;
+    }
 }
 //# sourceMappingURL=linked-list.js.map
